@@ -1,0 +1,209 @@
+[
+  {
+    "id": "pdf-to-cad",
+    "name": "PDF2CAD",
+    "tagline": "Chuyển PDF sang DXF / DWG & Công cụ Office",
+    "repo": "Phat-471/pdf-to-cad",
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\PDF2CAD\\PDF2CAD.exe",
+      "E:\\code\\03_Desktop_Apps\\pdf-to-cad\\dist\\PDF2CAD\\PDF2CAD.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Chuyển PDF sang DXF / DWG giữ đúng tỷ lệ & chữ",
+      "Nhận diện hình tròn (CIRCLE), cung tròn (ARC), tô đặc (HATCH)",
+      "Đo tỷ lệ 2 điểm & khoanh vùng cắt trực tiếp trên Preview",
+      "Chuyển đổi PDF <-> Word/Excel, gộp/tách/nén PDF & xóa Macro"
+    ]
+  },
+  {
+    "id": "suamay-fixtools",
+    "name": "Sửa Máy FixTools",
+    "tagline": "Bộ công cụ sửa lỗi & tối ưu Windows nhanh",
+    "repo": "Phat-471/suamay-fixtools-releases",
+    "aliases": ["Suamay", "FixTools"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\SuamayFixTools\\SuamayFixTools.exe",
+      "{PROGRAMFILES}\\SuamayFixTools\\SuamayFixTools.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Sửa nhanh các lỗi phổ biến trên Windows",
+      "Dọn dẹp hệ thống & tối ưu hiệu năng máy tính",
+      "Hỗ trợ kiểm tra cấu hình và dịch vụ nền"
+    ]
+  },
+  {
+    "id": "so-sanh-file",
+    "name": "So Sánh File",
+    "tagline": "Đối chiếu nội dung & phát hiện khác biệt tệp",
+    "repo": "Phat-471/so-sanh-file-releases",
+    "aliases": ["PDFDrawingDiff", "SoSanhFile"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\So Sánh File\\PDFDrawingDiff.exe",
+      "{LOCALAPPDATA}\\Programs\\SoSanhFile\\SoSanhFile.exe",
+      "{PROGRAMFILES}\\SoSanhFile\\SoSanhFile.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "So sánh trực quan sự khác biệt giữa 2 bản vẽ PDF",
+      "Khoanh vùng thay đổi rõ nét theo màu sắc",
+      "Hỗ trợ đối chiếu nhiều trang nhanh chóng"
+    ]
+  },
+  {
+    "id": "kt-tools",
+    "name": "KT Tools",
+    "tagline": "Tiện ích hỗ trợ nghiệp vụ kế toán & chứng từ",
+    "repo": "Phat-471/kt-release",
+    "aliases": ["Phần Mềm Kế Toán", "KeToanCongDoan"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\KeToanCongDoan\\KeToanCongDoan.exe",
+      "{LOCALAPPDATA}\\Programs\\KT\\KT.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Quản lý sổ sách, thu chi và chứng từ kế toán",
+      "Xuất báo cáo định kỳ nhanh chóng",
+      "Tự động kiểm tra và đối chiếu số liệu"
+    ]
+  },
+  {
+    "id": "lan-search",
+    "name": "LAN Search Enterprise",
+    "tagline": "Tìm kiếm tệp tin tốc độ cao trong mạng LAN",
+    "repo": "Phat-471/lan-search-enterprise-releases",
+    "aliases": ["LAN Search"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\LAN Search Enterprise\\LAN_Search.exe",
+      "{LOCALAPPDATA}\\Programs\\LANSearch\\LANSearch.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Tìm kiếm tệp tin tức thì trên máy và thư mục chia sẻ LAN",
+      "Lọc theo định dạng, kích thước và ngày sửa đổi",
+      "Mở nhanh tệp hoặc thư mục chứa tệp"
+    ]
+  },
+  {
+    "id": "chamcong",
+    "name": "Chấm Công",
+    "tagline": "Quản lý chấm công & tổng hợp bảng công",
+    "repo": "Phat-471/chamcong",
+    "aliases": ["ChamCong"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\ChamCong\\ChamCong.exe",
+      "{PROGRAMFILES}\\ChamCong\\ChamCong.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Tổng hợp dữ liệu chấm công nhân sự",
+      "Tính ngày công, tăng ca và xuất bảng Excel",
+      "Quản lý ca làm việc linh hoạt"
+    ]
+  },
+  {
+    "id": "pdf-viewer-app",
+    "name": "PDF Viewer",
+    "tagline": "Trình xem & đọc tài liệu PDF gọn nhẹ",
+    "repo": "Phat-471/pdf-viewer-app",
+    "aliases": ["PDFViewer"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\PDFViewer\\PDFViewer.exe",
+      "{PROGRAMFILES}\\PDFViewer\\PDFViewer.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Mở và cuộn trang PDF siêu mượt",
+      "Hỗ trợ thu phóng, tìm kiếm văn bản và in ấn",
+      "Giao diện tối giản, ít tốn RAM"
+    ]
+  },
+  {
+    "id": "tool-caiwin",
+    "name": "Tool Cài Win",
+    "tagline": "Hỗ trợ cài đặt Windows & phần mềm thiết yếu",
+    "repo": "Phat-471/tool_caiwin",
+    "aliases": ["ToolCaiWin"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\ToolCaiWin\\ToolCaiWin.exe",
+      "{PROGRAMFILES}\\ToolCaiWin\\ToolCaiWin.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Tự động hóa các bước thiết lập sau khi cài Windows",
+      "Cài đặt nhanh bộ phần mềm văn phòng cơ bản",
+      "Tối ưu cấu hình hệ thống ban đầu"
+    ]
+  },
+  {
+    "id": "kata-pro-cad",
+    "name": "Kata Pro CAD",
+    "tagline": "Tiện ích hỗ trợ triển khai bản vẽ kết cấu CAD",
+    "repo": "Phat-471/kata-pro-cad",
+    "aliases": ["KataPro", "Kata"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\KataPro\\KataPro.exe",
+      "{PROGRAMFILES}\\KataPro\\KataPro.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Hỗ trợ triển khai chi tiết bản vẽ trên AutoCAD",
+      "Tăng tốc thống kê và bóc tách khối lượng",
+      "Tích hợp thanh công cụ nổi tiện lợi"
+    ]
+  },
+  {
+    "id": "vps-manager",
+    "name": "VPS Manager",
+    "tagline": "Quản lý kết nối & theo dõi máy chủ VPS",
+    "repo": "Phat-471/vps-manager",
+    "aliases": ["VPSManager"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\Programs\\VPSManager\\VPSManager.exe",
+      "{PROGRAMFILES}\\VPSManager\\VPSManager.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Quản lý danh sách VPS và kết nối Remote nhanh",
+      "Theo dõi trạng thái hoạt động của máy chủ",
+      "Lưu cấu hình đăng nhập an toàn"
+    ]
+  },
+  {
+    "id": "hp-browser",
+    "name": "HP Browser",
+    "tagline": "Trình duyệt gọn nhẹ tối ưu riêng tư trên Android",
+    "repo": "Phat-471/an-browser-release",
+    "platform": "mobile",
+    "features": [
+      "Chặn quảng cáo & trình theo dõi trên điện thoại",
+      "Lướt web nhanh, tiết kiệm pin và dung lượng",
+      "Cài đặt trực tiếp qua file APK"
+    ]
+  },
+  {
+    "id": "youtube-adfree",
+    "name": "YouTube AdFree",
+    "tagline": "Xem YouTube không quảng cáo trên điện thoại",
+    "repo": "Phat-471/youtube-adfree-release",
+    "platform": "mobile",
+    "features": [
+      "Xem video YouTube không bị gián đoạn bởi quảng cáo",
+      "Hỗ trợ phát nền khi tắt màn hình",
+      "Cài đặt nhanh qua mã QR APK"
+    ]
+  },
+  {
+    "id": "appxe",
+    "name": "AppXe",
+    "tagline": "Quản lý điều hành & lịch trình đặt xe trên Android",
+    "repo": "Phat-471/appxe",
+    "platform": "mobile",
+    "features": [
+      "Theo dõi lịch trình và điều phối xe trực tiếp",
+      "Cập nhật trạng thái chuyến đi theo thời gian thực",
+      "Cài đặt nhanh qua mã QR APK"
+    ]
+  }
+]
