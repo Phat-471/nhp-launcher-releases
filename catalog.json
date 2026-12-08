@@ -104,10 +104,10 @@
   },
   {
     "id": "pdf-viewer-app",
-    "name": "PDF Viewer",
+    "name": "PDF Pro",
     "tagline": "Trình xem & đọc tài liệu PDF gọn nhẹ",
     "repo": "Phat-471/pdf-viewer-app",
-    "aliases": ["PDFViewer"],
+    "aliases": ["PDF Pro", "PDFViewer", "PDF Viewer"],
     "detect_paths": [
       "{LOCALAPPDATA}\\Programs\\PDFViewer\\PDFViewer.exe",
       "{PROGRAMFILES}\\PDFViewer\\PDFViewer.exe"
