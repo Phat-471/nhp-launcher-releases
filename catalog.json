@@ -6,7 +6,7 @@
     "repo": "Phat-471/pdf-to-cad",
     "detect_paths": [
       "{LOCALAPPDATA}\\Programs\\PDF2CAD\\PDF2CAD.exe",
-      "E:\\code\\03_Desktop_Apps\\pdf-to-cad\\dist\\PDF2CAD\\PDF2CAD.exe"
+      "{PROGRAMFILES}\\PDF2CAD\\PDF2CAD.exe"
     ],
     "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
     "features": [
