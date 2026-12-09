@@ -171,6 +171,25 @@
     ]
   },
   {
+    "id": "hp-downloader",
+    "name": "hp Downloader",
+    "tagline": "Trình tải đa luồng tốc độ cao & Bắt link video",
+    "repo": "Phat-471/omni_downloader",
+    "aliases": ["hpDownloader", "OmniDownloader"],
+    "detect_paths": [
+      "{LOCALAPPDATA}\\hpDownloader\\hpDownloader.exe",
+      "{LOCALAPPDATA}\\Programs\\hp Downloader\\hpDownloader.exe",
+      "{PROGRAMFILES}\\hpDownloader\\hpDownloader.exe"
+    ],
+    "silent_args": ["/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART"],
+    "features": [
+      "Tải đa luồng 32-64 kết nối song song tốc độ cao (Rust Tokio)",
+      "Tích hợp Browser Extension bắt link video YouTube, TikTok, Facebook",
+      "Tạm dừng / tiếp tục an toàn và tự động cập nhật phiên bản mới",
+      "Kéo thả liên kết, chọn nhiều dòng và lập lịch tải thông minh"
+    ]
+  },
+  {
     "id": "hp-browser",
     "name": "HP Browser",
     "tagline": "Trình duyệt gọn nhẹ tối ưu riêng tư trên Android",
